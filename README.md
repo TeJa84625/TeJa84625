@@ -1,4 +1,6 @@
-# Hi 👋, I'm Teja Gavara, a B.Tech IT Developer, Robotics & IoT Builder, and AI/Cloud Enthusiast.
+# ![Hi, I'm Teja Gavara](https://readme-typing-svg.herokuapp.com?font=Bitcount+Grid+Double&weight=300&size=30&duration=10000&pause=5000&width=435&lines=Hii%2C+I'm+TEJA+GAVARA.)
+
+# A B.Tech IT Developer, Robotics & IoT Builder, and AI/Cloud Enthusiast.
 <br>
 
 **Connect with Me:**  
