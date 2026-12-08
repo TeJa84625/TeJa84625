@@ -1,8 +1,10 @@
 <div align="center">
+  
+<a href="#">
+  <img src="https://capsule-render.vercel.app/api? type=blur&amp;height=300&amp;color=timeGradient&amp;section=header&amp;reversal=false&amp;text=TEJA+GAVARA&amp;textBg=false&amp;fontSize=70&amp;fontAlign=50&amp;fontAlignY=50&amp;rotate=0&amp;strokeWidth=0&amp;descSize=20&amp;descAlign=50&amp;descAlignY=60" alt="TEJA GAVARA blur banner" width="100%" />
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=blur&amp;height=300&amp;color=timeGradient&amp;section=header&amp;reversal=false&amp;text=TEJA+GAVARA&amp;textBg=false&amp;fontSize=70&amp;fontAlign=50&amp;fontAlignY=50&amp;rotate=0&amp;strokeWidth=0&amp;descSize=20&amp;descAlign=50&amp;descAlignY=60" alt="TEJA GAVARA blur banner" width="100%" />
-
-<a href="https://tejagavara.vercel.app">
+<a href="#">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=00F5D4&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Developer+%7C+Web+%2C+Apps+%26+Cloud.;Innovator+%7C+FlavorBot+(MSME+IDEA+Hackathon+5.0);Game+Designer+%7C+UE5+%26+Interactive+Play+Systems.;" alt="Tags" />
 </a>
 
